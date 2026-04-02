@@ -1,0 +1,6 @@
+Change_master
+Change_branch`<<<<<<< HEAD
+Change_master
+=======
+Change_branch2
+>>>>>>> branch2
